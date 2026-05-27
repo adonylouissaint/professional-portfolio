@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Portfolio | João Silva</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">&lt;JS /&gt;</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Início</a></li>
+        <li><a href="#about" class="nav-link">Sobre</a></li>
+        <li><a href="#skills" class="nav-link">Habilidades</a></li>
+        <li><a href="#projects" class="nav-link">Projetos</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Olá, eu sou</p>
+      <h1 class="hero-name">João <span class="highlight">Silva</span></h1>
+      <div class="hero-role">
+        <span class="role-prefix">// </span>
+        <span class="typed-text" id="typed-text"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-description">
+        Desenvolvedor apaixonado por construir soluções elegantes e performáticas,
+        transformando ideias em experiências digitais de alto impacto.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+        <a href="#contact" class="btn btn-outline">Fale Comigo</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:joao@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// sobre mim</span>
+        <h2 class="section-title">Quem sou eu</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-image">
+            <div class="avatar-placeholder">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="about-badge">
+              <span class="badge-number">3+</span>
+              <span class="badge-text">Anos de<br/>Experiência</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Desenvolvedor Full Stack & Entusiasta de Tecnologia</h3>
+          <p>
+            Sou um desenvolvedor de software com mais de 3 anos de experiência criando
+            aplicações web robustas e escaláveis. Tenho forte atuação no desenvolvimento
+            <strong>front-end e back-end</strong>, com foco em performance, acessibilidade
+            e boas práticas de código.
+          </p>
+          <p>
+            Acredito que um bom software vai além do código — envolve entender o problema,
+            colaborar com o time e entregar valor real ao usuário final. Estou sempre
+            aprendendo novas tecnologias e aprimorando minhas habilidades.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="20">0</span>
+              <span class="stat-label">Projetos Entregues</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-label">Clientes Satisfeitos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="500">0</span>
+              <span class="stat-label">Commits no GitHub</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Baixar Currículo
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HABILIDADES ===== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// habilidades</span>
+        <h2 class="section-title">Stack Tecnológico</h2>
+      </div>
+
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-tab="frontend">Front-End</button>
+        <button class="tab-btn" data-tab="backend">Back-End</button>
+        <button class="tab-btn" data-tab="tools">Ferramentas</button>
+      </div>
+
+      <div class="skills-content">
+        <!-- Front-End -->
+        <div class="tab-panel active" id="tab-frontend">
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+              <span class="skill-name">HTML5</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+              <span class="skill-name">CSS3</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon js"><i class="fab fa-js-square"></i></div>
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon react"><i class="fab fa-react"></i></div>
+              <span class="skill-name">React</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon ts"><i class="fas fa-code"></i></div>
+              <span class="skill-name">TypeScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon tailwind"><i class="fas fa-wind"></i></div>
+              <span class="skill-name">Tailwind CSS</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Back-End -->
+        <div class="tab-panel" id="tab-backend">
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+              <span class="skill-name">Node.js</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon python"><i class="fab fa-python"></i></div>
+              <span class="skill-name">Python</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon db"><i class="fas fa-database"></i></div>
+              <span class="skill-name">PostgreSQL</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              <span class="skill-percent">72%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon mongo"><i class="fas fa-leaf"></i></div>
+              <span class="skill-name">MongoDB</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon api"><i class="fas fa-plug"></i></div>
+              <span class="skill-name">REST API</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon express"><i class="fas fa-server"></i></div>
+              <span class="skill-name">Express.js</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              <span class="skill-percent">78%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ferramentas -->
+        <div class="tab-panel" id="tab-tools">
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+              <span class="skill-name">Git & GitHub</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon docker"><i class="fab fa-docker"></i></div>
+              <span class="skill-name">Docker</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon linux"><i class="fab fa-linux"></i></div>
+              <span class="skill-name">Linux</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon figma"><i class="fab fa-figma"></i></div>
+              <span class="skill-name">Figma</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon aws"><i class="fab fa-aws"></i></div>
+              <span class="skill-name">AWS</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+              <span class="skill-percent">55%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon agile"><i class="fas fa-tasks"></i></div>
+              <span class="skill-name">Agile / Scrum</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETOS ===== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// projetos</span>
+        <h2 class="section-title">Trabalhos em Destaque</h2>
+      </div>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="api">API</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card" data-category="web">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Ver projeto"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Ver código"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">Plataforma de e-commerce completa com carrinho, pagamentos e painel administrativo.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="api">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Ver projeto"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Ver código"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">API de Automação</h3>
+            <p class="project-desc">API RESTful para automação de tarefas com autenticação JWT e documentação Swagger.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Ver projeto"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Ver código"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Dashboard Analytics</h3>
+            <p class="project-desc">Dashboard interativo com gráficos em tempo real para análise de dados de negócios.</p>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Chart.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="mobile">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Ver projeto"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Ver código"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">App de Finanças</h3>
+            <p class="project-desc">Aplicativo mobile para controle financeiro pessoal com relatórios e metas.</p>
+            <div class="project-tags">
+              <span class="tag">React Native</span>
+              <span class="tag">Expo</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="api">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+              <i class="fas fa-lock"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Ver projeto"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Ver código"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Auth Microservice</h3>
+            <p class="project-desc">Microsserviço de autenticação com OAuth2, refresh tokens e rate limiting.</p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Redis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <div class="project-image">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Ver projeto"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Ver código"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Plataforma EAD</h3>
+            <p class="project-desc">Sistema de ensino online com videoaulas, quizzes e certificados automáticos.</p>
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Prisma</span>
+              <span class="tag">AWS S3</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// contato</span>
+        <h2 class="section-title">Vamos Conversar</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            Estou disponível para projetos freelance, oportunidades de emprego
+            ou apenas uma boa conversa sobre tecnologia. Entre em contato!
+          </p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">E-mail</span>
+                <a href="mailto:joao@email.com" class="contact-value">joao@email.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://linkedin.com" target="_blank" class="contact-value">linkedin.com/in/joaosilva</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com" target="_blank" class="contact-value">github.com/joaosilva</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-label">Localização</span>
+                <span class="contact-value">São Paulo, Brasil</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Assunto</label>
+            <input type="text" id="subject" name="subject" placeholder="Sobre o que é?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+          </button>
+          <div class="form-feedback" id="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">
+          Desenvolvido com <span class="heart">&#9829;</span> por <strong>João Silva</strong>
+        </p>
+        <p class="footer-copy">&copy; <span id="year"></span> Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="back-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
